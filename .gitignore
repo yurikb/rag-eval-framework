@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+.env
+.venv/
+.idea/
+*.iml
+.DS_Store
+docs/*-eval-report.json
