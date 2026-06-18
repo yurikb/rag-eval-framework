@@ -1,0 +1,58 @@
+{
+  "total_samples": 5,
+  "avg_context_precision": 0.5333333333333333,
+  "avg_context_recall": 1.0,
+  "avg_faithfulness": 0.7592384807596202,
+  "avg_answer_relevancy": 0.6880000000000001,
+  "avg_latency_ms": 0.2004799956921488,
+  "p95_latency_ms": 0.47369999811053276,
+  "p99_latency_ms": 0.47369999811053276,
+  "hallucination_rate": 0.0,
+  "sample_scores": [
+    {
+      "question": "What is the statute of limitations for breach of contract in Brazil?",
+      "context_precision": 0.3333333333333333,
+      "context_recall": 1.0,
+      "faithfulness": 0.6333333333333333,
+      "answer_relevancy": 0.8400000000000001,
+      "latency_ms": 0.24429999757558107,
+      "notes": []
+    },
+    {
+      "question": "Can an employer terminate a pregnant employee?",
+      "context_precision": 0.3333333333333333,
+      "context_recall": 1.0,
+      "faithfulness": 0.825,
+      "answer_relevancy": 0.8,
+      "latency_ms": 0.09820002014748752,
+      "notes": []
+    },
+    {
+      "question": "What are the requirements for a valid will in Brazil?",
+      "context_precision": 1.0,
+      "context_recall": 1.0,
+      "faithfulness": 0.5862068965517241,
+      "answer_relevancy": 0.6000000000000001,
+      "latency_ms": 0.1005999802146107,
+      "notes": []
+    },
+    {
+      "question": "What is the penalty for tax evasion in Brazil?",
+      "context_precision": 0.6666666666666666,
+      "context_recall": 1.0,
+      "faithfulness": 0.856,
+      "answer_relevancy": 0.8,
+      "latency_ms": 0.47369999811053276,
+      "notes": []
+    },
+    {
+      "question": "How does the LGPD define personal data?",
+      "context_precision": 0.3333333333333333,
+      "context_recall": 1.0,
+      "faithfulness": 0.8956521739130434,
+      "answer_relevancy": 0.4,
+      "latency_ms": 0.08559998241253197,
+      "notes": []
+    }
+  ]
+}

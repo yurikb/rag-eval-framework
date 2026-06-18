@@ -1,0 +1,35 @@
+{
+  "total_samples": 2,
+  "avg_context_precision": 0.5,
+  "avg_context_recall": 1.0,
+  "avg_faithfulness": 0.3255882352941177,
+  "avg_answer_relevancy": 0.6516666666666667,
+  "avg_latency_ms": 0.056550008594058454,
+  "p95_latency_ms": 0.05930001498199999,
+  "p99_latency_ms": 0.05930001498199999,
+  "hallucination_rate": 1.0,
+  "sample_scores": [
+    {
+      "question": "What is the capital of France?",
+      "context_precision": 0.5,
+      "context_recall": 1.0,
+      "faithfulness": 0.2411764705882353,
+      "answer_relevancy": 0.5700000000000001,
+      "latency_ms": 0.05930001498199999,
+      "notes": [
+        "HALLUCINATION: answer not grounded in context"
+      ]
+    },
+    {
+      "question": "When was the Brazilian Constitution enacted?",
+      "context_precision": 0.5,
+      "context_recall": 1.0,
+      "faithfulness": 0.41000000000000003,
+      "answer_relevancy": 0.7333333333333334,
+      "latency_ms": 0.053800002206116915,
+      "notes": [
+        "HALLUCINATION: answer not grounded in context"
+      ]
+    }
+  ]
+}
